@@ -5,7 +5,7 @@ A comprehensive task management system built with Spring Boot 4.0, providing rob
 ## Table of Contents
 
 - [Overview](#overview)
-- [Features](#features)
+- [Features](#features) 
 - [Technology Stack](#technology-stack)
 - [Prerequisites](#prerequisites)
 - [Installation](#installation)
